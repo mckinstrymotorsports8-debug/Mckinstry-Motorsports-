@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McKinstry Motorsports | #8 Late Model Champion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;900&display=swap');
+        
+        body { font-family: 'Inter', sans-serif; background-color: #000; color: #fff; }
+        .racing-orange { color: #ff6600; }
+        .bg-racing-orange { background-color: #ff6600; }
+        
+        .carbon-bg {
+            background-color: #111;
+            background-image: linear-gradient(45deg, #000 25%, transparent 25%, transparent 75%, #000 75%, #000), 
+            linear-gradient(45deg, #000 25%, transparent 25%, transparent 75%, #000 75%, #000);
+            background-size: 10px 10px;
+        }
+
+        .hero-image {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)), 
+            url('https://photos.smugmug.com/2012-Race-season/0505-Canaan-Fair-Speedway/i-nKHg2MF/0/MFZGmdkCStnDFdJvK6K8wRfdzfQsGmjk34LZQHCgb/XL/P1040686-XL.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 bg-black/90 border-b border-zinc-800 p-4 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-black italic tracking-tighter uppercase">McKinstry <span class="racing-orange">#8</span></h1>
+            <div class="space-x-6 text-xs font-bold uppercase tracking-widest hidden md:flex">
+                <a href="#stats" class="hover:text-orange-500">Stats</a>
+                <a href="#gallery" class="hover:text-orange-500">Gallery</a>
+                <a href="#sponsors" class="hover:text-orange-500">Sponsors</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-image h-screen flex flex-col justify-center items-center text-center px-4">
+        <span class="bg-racing-orange text-black font-black px-4 py-1 mb-4 transform -skew-x-12">5-TIME CHAMPION</span>
+        <h2 class="text-6xl md:text-8xl font-black italic uppercase leading-none mb-6">McKinstry<br>Motorsports</h2>
+        <p class="text-zinc-400 tracking-[0.5em] uppercase text-sm">Racing Heritage | Vermont</p>
+    </section>
+
+    <section id="stats" class="bg-racing-orange py-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-black font-black italic">
+            <div><p class="text-4xl uppercase">5</p><p class="text-sm">Titles</p></div>
+            <div><p class="text-4xl uppercase">#8</p><p class="text-sm">Car Number</p></div>
+            <div><p class="text-4xl uppercase">Late</p><p class="text-sm">Model</p></div>
+            <div><p class="text-4xl uppercase">VT</p><p class="text-sm">Home Base</p></div>
+        </div>
+    </section>
+
+    <section id="gallery" class="carbon-bg py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-3xl font-black italic uppercase mb-12 border-l-8 border-orange-600 pl-4">Race Log</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <img src="https://photos.smugmug.com/2012-Race-season/0505-Canaan-Fair-Speedway/i-nKHg2MF/0/MFZGmdkCStnDFdJvK6K8wRfdzfQsGmjk34LZQHCgb/XL/P1040686-XL.jpg" class="grayscale hover:grayscale-0 transition duration-500 border border-zinc-800">
+                <img src="https://photos.smugmug.com/2012-Race-season/0505-Canaan-Fair-Speedway/i-tLcZ9Qn/0/LKkNNc92ZQtp9hkPqdpcxXRP4hJdfFmSDVhLHkK2m/XL/P1040631-XL.jpg" class="grayscale hover:grayscale-0 transition duration-500 border border-zinc-800">
+                <img src="https://photos.smugmug.com/2012-Race-season/0505-Canaan-Fair-Speedway/i-kdgRRJK/0/KhcmjtPR5fFpXFQjtQ9GL9R9TMscWbV7qVk5ZJsNN/XL/P1040630-XL.jpg" class="grayscale hover:grayscale-0 transition duration-500 border border-zinc-800">
+            </div>
+        </div>
+    </section>
+
+    <section id="sponsors" class="bg-white py-20 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h3 class="text-black text-3xl font-black italic uppercase mb-16">Official Partners</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-center opacity-80">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFYeu62Cii0whNnSX82cHJGXNY1G48Z0VRjQ&s" alt="Sponsor" class="h-20 mx-auto">
+                <img src="https://cdn.worldvectorlogo.com/logos/simpson.svg" alt="Simpson" class="h-20 mx-auto">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhfHEmb47TfYVrugJ9PcVOhuzgZkEfo5uiuA&s" alt="Sponsor" class="h-20 mx-auto">
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-zinc-900 text-zinc-600 text-xs tracking-widest uppercase">
+        &copy; 2026 McKinstry Motorsports | Vermont
+    </footer>
+
+</body>
+</html>
