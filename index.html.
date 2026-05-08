@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McKinstry Motorsports | Official Site</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .carbon-bg {
+            background-color: #0a0a0a;
+            background-image: radial-gradient(#1a1a1a 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-black text-white font-sans">
+
+    <nav class="flex items-center justify-between px-8 py-6 bg-black/90 sticky top-0 z-50 border-b border-zinc-800">
+        <a href="#" class="flex items-center space-x-2">
+            <img src="main-logo.png" alt="Logo" class="h-10 w-auto">
+            <span class="text-xl font-black italic uppercase tracking-tighter">McKinstry <span class="text-orange-600">Motorsports</span></span>
+        </a>
+        <div class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-widest">
+            <a href="#gallery" class="hover:text-orange-600 transition">Race Log</a>
+            <a href="#partners" class="hover:text-orange-600 transition">Partners</a>
+        </div>
+    </nav>
+
+    <header class="relative h-[70vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black z-10"></div>
+        <div class="relative z-20 text-center px-4">
+            <h1 class="text-6xl md:text-8xl font-black italic uppercase tracking-tighter mb-4">Built for <span class="text-orange-600">Speed</span></h1>
+            <p class="text-zinc-400 uppercase tracking-[0.3em] font-light">The Official Digital Archive</p>
+        </div>
+    </header>
+
+    <section id="gallery" class="carbon-bg py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-3xl font-black italic uppercase mb-12 border-l-8 border-orange-600 pl-4">Race Log</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="507993234_24865198853079984_7915778932519001280_n.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="506440076_24843168121949724_1914969063159155522_n.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="552961241_25723751060558088_582111798710527700_n.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="553677617_25719188714347656_8697058062070782871_n.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="555063695_25735466949386499_5346998726004271945_n.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="555066547_25735133396086521_599361757840420666_n.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="https://photos.smugmug.com/2012-Race-season/0505-Canaan-Fair-Speedway/i-nKHg2MF/0/MFZGmdkCStnDFdJvK6K8wRfdzfQsGmjk34LZQHCgb/XL/P1040686-XL.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="https://photos.smugmug.com/2012-Race-season/0505-Canaan-Fair-Speedway/i-tLcZ9Qn/0/LKkNNc92ZQtp9hkPqdpcxXRP4hJdfFmSDVhLHkK2m/XL/P1040631-XL.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+                <div class="overflow-hidden border border-zinc-800 bg-zinc-900 group">
+                    <img src="https://photos.smugmug.com/2012-Race-season/0505-Canaan-Fair-Speedway/i-kdgRRJK/0/KhcmjtPR5fFpXFQjtQ9GL9R9TMscWbV7qVk5ZJsNN/XL/P1040630-XL.jpg" class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="partners" class="bg-zinc-900 py-20 px-6 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto text-center">
+            <h3 class="text-xl font-bold uppercase mb-12 tracking-widest text-zinc-400">Our Partners</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                <div class="bg-white/5 p-4 border border-zinc-700 rounded hover:border-orange-600 transition"><img src="main-logo.png" class="h-16 mx-auto object-contain"></div>
+                <div class="bg-white/5 p-4 border border-zinc-700 rounded hover:border-orange-600 transition"><img src="sponsor-logo.png" class="h-16 mx-auto object-contain"></div>
+                <div class="bg-white/5 p-4 border border-zinc-700 rounded hover:border-orange-600 transition"><img src="sponsor-3.png" class="h-16 mx-auto object-contain"></div>
+                <div class="bg-white/5 p-4 border border-zinc-700 rounded hover:border-orange-600 transition"><img src="team-logo.png" class="h-16 mx-auto object-contain"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 text-center border-t border-zinc-900">
+        <img src="main-logo.png" alt="Logo" class="h-12 mx-auto mb-6 opacity-30 grayscale">
+        <p class="text-zinc-600 text-xs uppercase tracking-[0.5em]">&copy; 2026 McKinstry Motorsports</p>
+    </footer>
+
+</body>
+</html>
